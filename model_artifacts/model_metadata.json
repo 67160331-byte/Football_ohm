@@ -1,0 +1,23 @@
+{
+  "project_name": "Football Player Value Prediction (No-Log)",
+  "model_type": "Random Forest Regressor Pipeline",
+  "r2_score": 0.9858,
+  "n_features": 11,
+  "feature_names": [
+    "age",
+    "height_cm",
+    "weight_kg",
+    "wage_eur",
+    "overall",
+    "shooting",
+    "pace",
+    "passing",
+    "dribbling",
+    "defending",
+    "physic"
+  ],
+  "target": "value_eur (ราคาประเมินจริง)",
+  "training_samples": 15155,
+  "test_samples": 3789,
+  "note": "This model predicts raw EUR values without log transformation."
+}
